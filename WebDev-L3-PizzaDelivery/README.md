@@ -1,76 +1,74 @@
 # 🍕 PizzaHub - MERN Stack Pizza Delivery Website
 
-A full-stack Pizza Delivery web application built using the MERN Stack as part of the Oasis Infobyte Web Development Internship (Level 3).
+## 📌 Project Overview
+
+PizzaHub is a full-stack Pizza Delivery Web Application developed using the MERN Stack. It provides a seamless experience for customers to browse pizzas, customize orders, make secure online payments, and track their orders. An Admin Panel is also included for managing pizzas, inventory, and customer orders.
 
 ## 🚀 Features
 
+### 👤 User
 - User Registration & Login
-- JWT Authentication
+- Email Verification
+- Forgot & Reset Password
+- User Profile Management
 - Browse Pizza Menu
-- Search & Filter Pizzas
-- Pizza Details Page
+- Pizza Builder (Size, Crust, Toppings, Extra Cheese)
 - Add to Cart
-- Update Cart Quantity
 - Checkout
-- Place Orders
+- Cash on Delivery
+- Razorpay Online Payment
 - Order History
-- User Profile
-- Admin Dashboard
-- Manage Pizzas
-- Manage Orders
-- Responsive Design
-- Toast Notifications
-- SEO Friendly Pages
+- Order Status Tracking
 
-## 🛠 Tech Stack
+### 👨‍💼 Admin
+- Secure Admin Login
+- Dashboard
+- Manage Pizzas (Add, Update, Delete)
+- Manage Orders
+- Update Order Status
+- Inventory Management
+- Low Stock Alerts
+
+## 🛠️ Tech Stack
 
 ### Frontend
-
 - React.js
-- Vite
 - Bootstrap 5
-- React Router DOM
+- React Router
+- Axios
 - React Hot Toast
-- Framer Motion
-- React Helmet
 
 ### Backend
-
 - Node.js
 - Express.js
 - MongoDB
 - Mongoose
 - JWT Authentication
-- bcryptjs
+- Nodemailer
+- Razorpay Integration
+- Node Cron
 
-## 📂 Project Structure
+## 📂 Folder Structure
+
+```
 WebDev-L3-PizzaDelivery/
 │
 ├── client/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
 ├── server/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── config/
-│   └── package.json
-│
-└── README.md
-
+├── screenshots/
+├── README.md
+└── .gitignore
+```
 
 ## ⚙️ Installation
 
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/WebDev-L3-PizzaDelivery.git
+git clone https://github.com/Mahak1106/OIBSIP.git
 ```
 
-### Client
+### Install Frontend
 
 ```bash
 cd client
@@ -78,39 +76,41 @@ npm install
 npm run dev
 ```
 
-### Server
+### Install Backend
 
 ```bash
 cd server
 npm install
-npm run dev
+npm start
 ```
 
 ---
 
-## 🔑 Environment Variables
+## 🔐 Environment Variables
 
 Create a `.env` file inside the server folder.
 
 ```
 PORT=5000
-
-MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
-
-JWT_SECRET=YOUR_SECRET_KEY
+MONGO_URI=YourMongoDBURI
+JWT_SECRET=YourJWTSecret
+EMAIL_USER=YourEmail
+EMAIL_PASS=YourPassword
+CLIENT_URL=http://localhost:5173
+RAZORPAY_KEY_ID=YourKey
+RAZORPAY_KEY_SECRET=YourSecret
 ```
+
+
+
+## 📸 Screenshots
+
+Project screenshots are available in the `screenshots` folder.
 
 ## 👩‍💻 Developed By
 
-Mahak 
-B.Tech Computer Science Engineering
+**Mahak**
 
-Oasis Infobyte Web Development Internship
+B.Tech CSE (2023–2027)
 
-Level 3 Project
-
----
-
-## 📄 License
-
-This project is developed for educational purposes under the Oasis Infobyte Internship Program.
+Oasis Infobyte Web Development Internship (Level 3)
